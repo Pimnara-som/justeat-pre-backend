@@ -8,7 +8,7 @@ type Rider struct {
 	gorm.Model
 	VehiclePlate string `json:"vehiclePlate"`
 	License      string `json:"license"`
-	DriveCard     string   `json:"driveCard"`
+	DriveCar     bool   `json:"driveCar"`
 
 	RiderStatusID uint        `json:"riderStatusId"`
 	RiderStatus   RiderStatus `json:"-"` // preload เฉพาะตอน detail

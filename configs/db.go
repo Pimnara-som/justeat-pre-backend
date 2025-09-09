@@ -31,6 +31,7 @@ func ConnectionDB() {
 		log.Fatalf("failed to connect database: %v", err)
 	}
 	db = database
+	db.Exec("PRAGMA foreign_keys = ON;")
 }
 
 func SetupDatabase() {
